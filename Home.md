@@ -21,9 +21,9 @@ This workflow needs to ensure that Pycharm's command line launcher is working:
 **Step Example**:  
     1. Open The Pycharm App  
     2. Go to Tools and Create Command-line Launcher, as follows:    
-    ![pycharm-alfred-workflow-create-cli](./doc/images/create_command_line_launcher.png)    
+    ![pycharm-alfred-workflow-create-cli](https://raw.githubusercontent.com/jeremy-jin/alfred-open-pycharm/master/doc/images/create_command_line_launcher.png)    
     3. In the popup windows, just click on OK  
-    ![pycharm-alfred-workflow-create-cli](./doc/images/create_command_line_launcher_popup_windows.png) 
+    ![pycharm-alfred-workflow-create-cli](https://raw.githubusercontent.com/jeremy-jin/alfred-open-pycharm/master/doc/images/create_command_line_launcher_popup_windows.png) 
     
 ### Install
 1. Download workflow from `package` folder, or [here](./package/alfred-open-pycharm.alfredworkflow?raw=true)
@@ -37,12 +37,12 @@ This workflow needs to ensure that Pycharm's command line launcher is working:
 **Example**   
 - Search `Open Recent`   
   1) Step 1    
-    ![pycharm-alfred-workflow-create-cli](./doc/images/search_open_recent.png) 
+    ![pycharm-alfred-workflow-create-cli](https://raw.githubusercontent.com/jeremy-jin/alfred-open-pycharm/master/doc/images/search_open_recent.png) 
   2) Step 2    
     Select a project searched and press the `Enter` key, this will open the project using `Pycharm APP`.   
     
 - Reveal a project in Finder
   1) Step 1    
-    ![pycharm-alfred-workflow-create-cli](./doc/images/search_open_recent.png)
+    ![pycharm-alfred-workflow-create-cli](https://raw.githubusercontent.com/jeremy-jin/alfred-open-pycharm/master/doc/images/search_open_recent.png)
   2) Step 2    
   Select a project searched and press the `Control` + `Enter` key, this will reveal the project in Finder. 
