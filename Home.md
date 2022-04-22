@@ -26,7 +26,7 @@ This workflow needs to ensure that Pycharm's command line launcher is working:
     ![pycharm-alfred-workflow-create-cli](https://raw.githubusercontent.com/jeremy-jin/alfred-open-pycharm/master/doc/images/create_command_line_launcher_popup_windows.png) 
     
 ### Install
-1. Download workflow from `package` folder, or [here](./package/alfred-open-pycharm.alfredworkflow?raw=true)
+1. Download workflow from `package` folder, or [here](https://github.com/jeremy-jin/alfred-open-pycharm/blob/master/package/alfred-open-pycharm.alfredworkflow?raw=true)
 2. Double-click on downloaded file (alfred-open-pycharm.alfredworkflow)
 
 ### How to use
